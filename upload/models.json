@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "updated": "2026-12-21",
+  "models": [
+    {
+      "id": "melband_roformer",
+      "name": "AI Vocal / Instrumental Separation (Mel-Band RoFormer)",
+      "version": "1.0",
+      "file": "MelBandRoformer-1.0.zip",
+      "size": 422060760,
+      "sha256": "f2d6c8fdb235dc8b064b9d9c5ff0e738e22abd69e0e06d68a7521c51fcb562a1",
+      "installedSize": 473643598,
+      "installAs": "MelBandRoformer.mlmodelc",
+      "sources": ["vocals"],
+      "minMacOS": "14.0",
+      "requiresAppleSilicon": true,
+      "minAppVersion": "3.1.0",
+      "license": "MIT (weights: Kimberley Jensen; architecture: Phil Wang)"
+    }
+  ]
+}

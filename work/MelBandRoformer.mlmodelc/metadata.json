@@ -1,0 +1,83 @@
+[
+  {
+    "metadataOutputVersion" : "3.0",
+    "shortDescription" : "Mel-Band RoFormer vocals (Kimberley Jensen, MIT) — body without STFT\/iSTFT",
+    "outputSchema" : [
+      {
+        "hasShapeFlexibility" : "0",
+        "isOptional" : "0",
+        "dataType" : "Float16",
+        "formattedType" : "MultiArray (Float16 1 × 2050 × 801 × 2)",
+        "shortDescription" : "",
+        "shape" : "[1, 2050, 801, 2]",
+        "name" : "vocals",
+        "type" : "MultiArray"
+      }
+    ],
+    "storagePrecision" : "Float16",
+    "modelParameters" : [
+
+    ],
+    "specificationVersion" : 7,
+    "mlProgramOperationTypeHistogram" : {
+      "Transpose" : 50,
+      "Squeeze" : 144,
+      "Ios16.gather" : 1,
+      "Ios16.softmax" : 12,
+      "Split" : 98,
+      "Ios16.linear" : 300,
+      "Ios16.add" : 49,
+      "Concat" : 37,
+      "Ios16.realDiv" : 96,
+      "Ios16.sigmoid" : 72,
+      "Tile" : 96,
+      "ExpandDims" : 1,
+      "Ios16.sub" : 1,
+      "Ios16.gelu" : 12,
+      "Ios16.tanh" : 120,
+      "Ios16.reshape" : 146,
+      "Ios16.matmul" : 26,
+      "SliceByIndex" : 6,
+      "Stack" : 26,
+      "Ios16.maximum" : 96,
+      "Ios16.mul" : 352,
+      "Ios16.reduceL2Norm" : 96
+    },
+    "computePrecision" : "Mixed (Float16, Int32)",
+    "isUpdatable" : "0",
+    "stateSchema" : [
+
+    ],
+    "availability" : {
+      "macOS" : "13.0",
+      "tvOS" : "16.0",
+      "visionOS" : "1.0",
+      "watchOS" : "9.0",
+      "iOS" : "16.0",
+      "macCatalyst" : "16.0"
+    },
+    "modelType" : {
+      "name" : "MLModelType_mlProgram"
+    },
+    "inputSchema" : [
+      {
+        "hasShapeFlexibility" : "0",
+        "isOptional" : "0",
+        "dataType" : "Float16",
+        "formattedType" : "MultiArray (Float16 1 × 2050 × 801 × 2)",
+        "shortDescription" : "",
+        "shape" : "[1, 2050, 801, 2]",
+        "name" : "spec",
+        "type" : "MultiArray"
+      }
+    ],
+    "userDefinedMetadata" : {
+      "com.github.apple.coremltools.conversion_date" : "2026-12-21",
+      "com.github.apple.coremltools.source" : "torch==2.7.0",
+      "com.github.apple.coremltools.version" : "9.0",
+      "com.github.apple.coremltools.source_dialect" : "TorchScript"
+    },
+    "generatedClassName" : "MelBandRoformer_f16",
+    "method" : "predict"
+  }
+]
